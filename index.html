@@ -19,6 +19,7 @@
         <div class="actions">
           <a class="button" href="tel:+496511234567">Jetzt anrufen</a>
           <a class="button ghost" href="mailto:mooooooo@kuh-trier.de">E-Mail</a>
+          <a class="button ghost" href="#bestellung">Schnell bestellen</a>
         </div>
       </section>
 
@@ -44,6 +45,168 @@
           <li>Kurzwege-Service direkt aus Trier</li>
           <li>Solarbetriebenes Werkstatt-Mobil</li>
         </ul>
+      </section>
+
+      <section class="scene-section" aria-labelledby="sceneTitle">
+        <h2 id="sceneTitle">Möbel-Zimmerei im Moseltal</h2>
+        <p class="scene-lead">
+          Hinter der Holzfabrik im schönen Moseltal zimmern fleißige Kühe Möbel
+          und arbeiten mit Blick aufs Brandenburger Tor und den Fernsehturm.
+        </p>
+
+        <div class="workscene" aria-hidden="true">
+          <div class="hill hill-a"></div>
+          <div class="hill hill-b"></div>
+
+          <div class="factory">
+            <div class="factory-roof"></div>
+            <div class="factory-smoke"></div>
+            <p>Holzfabrik Mooo</p>
+          </div>
+
+          <div class="landmark gate"></div>
+          <div class="landmark tower"></div>
+
+          <div class="worker-cows">
+            <figure class="worker-card loading">
+              <img
+                class="ai-cow"
+                data-seed="1301"
+                data-prompt="AI generated image of a silly cow carpenter in traditional German Zimmermannstracht building a wooden chair, Mosel valley workshop, Brandenburg Gate and Fernsehturm in the background, warm daylight"
+                alt="KI-Bild: Kuh in Zimmermannstracht beim Stuhlbau"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Stuhlbau</figcaption>
+            </figure>
+
+            <figure class="worker-card loading">
+              <img
+                class="ai-cow"
+                data-seed="1302"
+                data-prompt="AI generated image of a silly cow in traditional Zimmermannstracht crafting a wooden dining table, wood factory area in Mosel valley, view of Brandenburg Gate and Fernsehturm, cinematic"
+                alt="KI-Bild: Kuh in Zimmermannstracht beim Tischbau"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Tischbau</figcaption>
+            </figure>
+
+            <figure class="worker-card loading">
+              <img
+                class="ai-cow"
+                data-seed="1303"
+                data-prompt="AI generated image of a silly cow carpenter in classic German Zimmermannstracht making a wooden cabinet, sustainable workshop, Mosel valley, Brandenburg Gate and Fernsehturm skyline, high detail"
+                alt="KI-Bild: Kuh in Zimmermannstracht beim Schrankbau"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Schrankbau</figcaption>
+            </figure>
+          </div>
+          <p class="ai-note">KI-generierte Arbeitskühe in Zimmermannstracht.</p>
+
+          <div class="mosel"></div>
+        </div>
+      </section>
+
+      <section class="order-section" id="bestellung">
+        <h2>Schnellbestellung für Schreiner & Zimmerei</h2>
+        <p class="order-intro">
+          Klassische Bestellfelder für eine schnelle Anfrage direkt an
+          Mooooooo aus Trier.
+        </p>
+
+        <form id="orderForm" class="order-form">
+          <div class="order-grid">
+            <label>
+              Name
+              <input type="text" name="name" required placeholder="Max Mustermann" />
+            </label>
+            <label>
+              Telefon
+              <input type="tel" name="phone" required placeholder="+49 651 1234567" />
+            </label>
+            <label>
+              E-Mail
+              <input type="email" name="email" placeholder="max@example.com" />
+            </label>
+            <label>
+              Ort
+              <input type="text" name="city" value="Trier" />
+            </label>
+          </div>
+
+          <fieldset>
+            <legend>Gewerk</legend>
+            <label class="inline-option">
+              <input type="radio" name="trade" value="Schreinerei" checked />
+              Schreinerei
+            </label>
+            <label class="inline-option">
+              <input type="radio" name="trade" value="Zimmerei" />
+              Zimmerei
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Dienstleistungen</legend>
+            <div class="service-grid">
+              <label class="inline-option">
+                <input type="checkbox" name="service" value="Moebelbau" />
+                Möbelbau
+              </label>
+              <label class="inline-option">
+                <input type="checkbox" name="service" value="Einbauschrank" />
+                Einbauschrank
+              </label>
+              <label class="inline-option">
+                <input type="checkbox" name="service" value="Dachstuhl" />
+                Dachstuhl
+              </label>
+              <label class="inline-option">
+                <input type="checkbox" name="service" value="Innenausbau" />
+                Innenausbau
+              </label>
+              <label class="inline-option">
+                <input type="checkbox" name="service" value="Reparatur" />
+                Reparatur
+              </label>
+              <label class="inline-option">
+                <input type="checkbox" name="service" value="Montage" />
+                Montage
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="order-grid">
+            <label>
+              Wunschtermin
+              <input type="date" name="date" />
+            </label>
+            <label>
+              Dringlichkeit
+              <select name="urgency">
+                <option value="normal">Normal</option>
+                <option value="schnell">Schnell</option>
+                <option value="heute">Heute noch</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="full">
+            Projektbeschreibung
+            <textarea
+              name="details"
+              rows="4"
+              placeholder="z.B. Massivholztisch 180x90 cm, Lieferung nach Trier-Euren"
+            ></textarea>
+          </label>
+
+          <button type="submit" class="button">Schnell bestellen</button>
+        </form>
+
+        <p id="orderFeedback" class="order-feedback" aria-live="polite"></p>
       </section>
     </main>
     <script src="app.js"></script>
