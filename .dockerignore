@@ -1,0 +1,7 @@
+.git
+.gitignore
+README.md
+LICENSE
+MIRRORS
+flake.nix
+pyproject.toml
